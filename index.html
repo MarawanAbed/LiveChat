@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>User Chat</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="chat-container">
+      <div class="chat-header">Live Chat (User)</div>
+      <div class="chat-box" id="chatBox"></div>
+      <div class="chat-input">
+        <input
+          id="messageInput"
+          maxlength="500"
+          placeholder="Type a message... (max 500 chars)"
+        />
+        <input type="file" id="fileInput" />
+        <button onclick="sendMessage()">Send</button>
+        <button onclick="startRecording()">🎤</button>
+      </div>
+    </div>
+    <script>
+      const userId = Math.floor(Math.random() * 100000);
+      const username = "User" + userId;
+      const isAdmin = false;
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/microsoft-signalr/7.0.5/signalr.min.js"></script>
+    <script src="chat.js"></script>
+    <script src="record.js"></script>
+  </body>
+</html>
